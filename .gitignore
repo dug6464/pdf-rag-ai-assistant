@@ -1,0 +1,25 @@
+# Environment variables & secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Local vector storage & uploaded private PDFs
+storage/
+*.pdf
+!data/java_multithreading_sample.pdf
+
+# IDE & OS artifacts
+.vscode/
+.DS_Store
+Thumbs.db

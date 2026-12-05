@@ -1,0 +1,8 @@
+streamlit==1.68.0
+llama-index-core==0.14.26
+llama-index-embeddings-google-genai==0.7.0
+llama-index-llms-google-genai==0.12.1
+llama-index-readers-file==0.8.0
+google-genai==2.34.0
+pypdf==6.21.4
+python-dotenv==1.2.4
